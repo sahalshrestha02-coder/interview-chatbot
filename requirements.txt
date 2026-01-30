@@ -1,0 +1,9 @@
+PyPDF2
+python-docx
+google-genai
+python-dotenv
+chromadb
+numpy
+fastapi
+uvicorn
+python-multipart
